@@ -1,0 +1,330 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Chasegetsyoucloser.com</title>
+		<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+		<meta name = "viewport" content = "width=device-width, minimum-scale=1.0, maximum-scale = 1.0, user-scalable = no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<link rel="manifest" href="/includes/site.json">
+		<meta name="msapplication-TileColor" content="#31357a">
+		<meta name="theme-color" content="#31357a">
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+		<link rel="stylesheet" href="https://cdn.mpeventapps.com/fontawesome/6.1.1/css/all.min.css">
+		
+<style>
+
+:root {
+	--primary-bc: #0e6cb5;
+	--secondary-bc: #297953;
+	--tertiary-bc: #00214d;
+
+	--page-header: rgba(16, 108, 182, .6);
+
+	--navigation-bc: rgba(255,255,255,.8);
+}
+
+/* Theme images  */
+
+	body {
+		background: #fff;
+	}
+
+
+
+	#login-background {
+		background: #fff;
+	}
+
+
+#jp-footer {
+    background: #005eb8;
+    color: #fff;
+}
+
+#jp-footer p {
+    font-size: 0.8rem !important;
+}
+</style>
+
+		<link rel="stylesheet" href="/includes/css-modernize/dist/styles.css">
+
+
+		
+		<script src="https://cdn.mpeventapps.com/jquery/3.5.1/jquery-3.5.1.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
+
+		
+		<script src="https://cdn.mpeventapps.com/sweetalert2/7.12.0/sweetalert2.js"></script>
+
+		
+		<script src="https://cdn.mpeventapps.com/jquery.browser/jquery.browser.js"></script>
+		<script src="https://cdn.mpeventapps.com/activitylogger/activityLogger.js"></script>
+		
+		
+		
+		
+		
+
+
+		<script src="/includes/js/layout.js?v=2.13"></script>
+		<script src="/includes/js/app.js?v=2.13"></script>
+
+		
+
+
+	<script src="https://cdn.mpeventapps.com/es-module-shims/es-module-shims.js" async></script>
+	<script type="importmap">{"imports":{"axios":"https://cdn.mpeventapps.com/axios/1.0.0/esm/axios.min.js","live-chat/chatBlock":"/includes/vue//live-chat/chatBlock.js","vue":"https://cdn.mpeventapps.com/vue/3.2.31/vue.esm-browser.prod.js","live-chat/likeButton":"/includes/vue//live-chat/likeButton.js","live-chat/adminActions":"/includes/vue//live-chat/adminActions.js","live-chat/submitForm":"/includes/vue//live-chat/submitForm.js","shared/tableLite":"/includes/vue//shared/tableLite.js","live-chat/loadingSpinner":"/includes/vue//live-chat/loadingSpinner.js","services/handlerService":"/includes/vue//services/handlerService.js","notification-admin/notificationsTable":"/includes/vue//notification-admin/notificationsTable.js","notification-admin/editForm":"/includes/vue//notification-admin/editForm.js"}}</script>
+
+
+
+		<script src=" https://www.chase.com/apps/chase/clientlibs/foundation/scripts/Reporting.js" language="Javascript1.2" type="text/javascript"></script>
+	</head>
+
+	<body>
+		
+	<script src="https://cdn.mpeventapps.com/jquery/3.5.1/jquery-3.5.1.min.js"></script>
+	<script type="text/javascript" src="/includes/js/sections/persistent-video.js"></script>
+
+
+<script>
+	$(function(){
+		$('#global-container').mp_persistentVideo();
+	});
+</script>
+		<style>
+	#page-back-btn {
+		display: none;
+	}
+	@media(max-width: 1024px){
+		.page-header {
+			padding-left: 80px!important;
+			position: relative;
+		}
+
+		#page-back-btn {
+			position: absolute;
+			left: 20px;
+			top: 50%;
+			margin-top: -20px;
+			display: block;
+		}
+	}
+	</style>
+
+	<script>
+		$(function(){
+			$('.page-header').prepend(`<a href="#" id="page-back-btn" class="btn btn-link"><i class="fal fa-angle-left"></i></a>`);
+			let searchParams = new URLSearchParams(window.location.search);
+
+
+			$('#page-back-btn').on('click', function(e){
+				e.preventDefault();
+				// if needed to be specific with certain pages could do so here
+				// var href = window.location.href;
+				// if(href.indexOf('/session-zoom/') > -1){
+				// 	window.location == '/agenda/'
+				// }
+
+				if (window.location.href.indexOf("nativeAppRedirect") > -1) {
+					// going back to a native page
+					let nativelocation = searchParams.get('nativeAppRedirect');
+					window.location = nativelocation;
+				}else{
+					history.back();
+				}
+
+			});
+
+
+		});
+	</script>
+
+		
+		<a href="#skip-to" class="skip-link">Skip to main content</a>
+		<div id="global-container">
+			
+			<main>
+				<div id="main-content">
+					
+<link rel="stylesheet" href="/includes/css-modernize/pages/login.css">
+
+	<div id="skip-to">
+		<div id="ie-message">
+			<div class="alert alert-info">This virtual experience does not support Internet Explorer. We recommend using the latest version of Google Chrome.
+			</div>
+		</div>
+		<div id="page-login">
+			<div class="page-contents">
+				<div class="row h-100 g-0">
+					<div class="col-md-12 h-100 bg-primary" style="min-height: 100vh;">
+						<div class="p-5 login-centerit text-center" style="padding-bottom: 70px !important">
+							<img src="/includes/images/logo@2x.png" alt="" class="img-fluid login-logo">
+							<p class="text-uppercase mt-5 fw-bold fs-3 text-white">Join us in the Chase Lounge</p>
+							
+							
+
+							<p class="mt-5 mb-4 text-white">As a Chase customer, you have exclusive access to Chase Lounges at select venues. Log in or create an account to explore Chase Lounge locations and reserve a spot before your next visit.<br>Capacity is limited.</p>
+
+							<div class="mt-5 px-5 py-4 login-centerit" style="background-color: #fff; text-align: left; color: #212529">
+								<div id="mobile-message">
+									
+								</div>
+
+								
+
+								
+									<p class="text-primary text-center fw-bold fs-4 m-0 mb-4">
+										Existing user? Log in here
+									</p>
+
+									<p class='fw-bold fs-6 m-0 mb-4'><b> Please note: This is a new Chase Lounge site. Beginning July 31, 2023, all users should create new login credentials to make reservations to the Chase Lounge.</b></p>
+
+									<form action="./" method="post" id="loginForm" aria-label="Login form">
+										
+										<input type="hidden" name="vc7389f9dc1cac54e6795022572170bf55f63432d3397a9c8846f1685600ee56be512961a7bb4c967e77c829865ed19ff" value="k742b1c22f67beffec451b8cfa0dd2be709b82fe8db18f57c" />
+										<input type="hidden" name="v7a1fe28c91224bd9cfa132654643fab27e64a15c0d9f4a6df12fc252a94bcf46d743ce676c651bbc48fc4a83cff0dd4a" value="6cvomh7xht3nre5cockoqqiest2ubjphb0ex3rw4" />
+										<div class="form-group">
+											<label for="email" class="form-label">Email</label>
+											<input type="email" name="email" id="email" value="" placeholder="Email Address" required class="form-control"/>
+										</div>
+										
+											<div class="form-group mt-3">
+												<label for="password" class="form-label">Password </label>
+												<div class="input-group">
+														<span class="input-group-text" id="showPass" aria-label="Toggle password visibility"><i class="fal fa-eye-slash"></i></span>
+														<input type="password" class="form-control" name="password" id="password" value="" placeholder="Password" autocomplete="off"/>
+														<span class='form-label-hint'><i>Please note: your Chase Lounge account is separate from your Chase banking account and leverages separate login credentials</i></span>
+												</div>
+											</div>
+										
+
+										
+
+										<div class="form-group mt-3">
+											<div class="form-check">
+												<input class="form-check-input" type="checkbox" id="agreeToPrivacy" name="agreeToPrivacy" value="1" required>
+												<label class="form-check-label" for="agreeToPrivacy">
+													I agree to the Stova <a href="https://stova.io/privacy-policy/" target="_blank">privacy policy</a>
+												</label>
+											</div>
+										</div>
+
+										<div class="form-group">
+											<div class="form-check">
+												<input class="form-check-input" type="checkbox" id="agreeToTerms" name="agreeToTerms" value="1"  required>
+												<label class="form-check-label" for="agreeToTerms">
+													I agree to the Stova <a href="https://stova.io/terms-of-use/" target="_blank" class="link-underline">terms</a>
+												</label>
+											</div>
+										</div>
+
+										<div class="form-group mt-3">
+											
+
+											<div class="d-grid mb-3">
+												<button type="submit" name="submit" class="btn btn-primary btn-lg mb-3">Log in</button>
+												<div class="text-center mb-2">
+													<a href="/forgot-password" class="link-underline">Forgot password?</a>
+												</div>
+
+												<hr/>
+
+												<p class="text-primary text-center fw-bold fs-4 mt-2 mb-4">
+													New user? Register below
+												</p>
+												<a href="/create-account/" class="btn btn-outline-primary btn-lg">Create an account</a>
+											</div>
+										</div>
+
+										
+									</form>
+								
+							</div>
+
+							<p class="text-uppercase fw-bold fs-5 mt-5 text-center text-white">Enjoy more moments with Chase Experiences&reg;</p>
+							<p class="mt-3 text-center"><a href="https://www.chase.com/personal/events/experiences" target="_blank" class="btn btn-light btn-sm mb-3">Learn More</a></p>
+							
+						</div>
+
+						
+    <div class="mph-nav-item" style="position: fixed; right: 20px; bottom: 20px; background-color: #005eb8; border-radius: 16px; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
+        <a href="javascript: void(0);" class="primary-nav-link icons text-white" aria-expanded="false" id="navitem-faq" aria-label="FAQs" style="font-size: 40px; line-height: 1;height: 40px;width: 40px;display: block;">
+            <i class="fal fa-circle-question"></i>
+        </a>
+        <div class="mph-sub-nav-item right-aligned-item" aria-labelledby="navitem-useritems">
+            <a href="/general-information/?page=us-open" class="mph-sub-nav-link">US Open</a>
+            <a href="/general-information/?page=madison-square-garden" class="mph-sub-nav-link">Madison Square Garden</a>
+            <a href="/general-information/?page=the-chicago-theater" class="mph-sub-nav-link">The Chicago Theater</a>
+            <a href="/general-information/?page=andy-roddick" class="mph-sub-nav-link">Andy Roddick</a> 
+        </div>
+    </div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script>
+		$( "#showPass" ).click(function() {
+			let icon = $(this).children('i');
+			let password = $('#password');
+			let children = $(this).children('i');
+			if (children.hasClass('fa-eye-slash')){
+				children.removeClass("fa-eye-slash").addClass("fa-eye");
+				password.attr('type', 'text');
+			}
+			else{
+				children.removeClass("fa-eye").addClass("fa-eye-slash");
+				password.attr('type', 'password')
+			}
+		});
+	</script>
+
+
+				</div>
+				
+    			
+				
+			</main>
+			<div class="backdrop-modal"></div>
+		</div>
+		<div id="jp-footer" class="d-flex align-items-center justify-content-center">
+			<p class="fs-6 text-center p-3">
+				JPMorgan Chase Bank, N.A. Member FDIC<br />
+				&copy; 2026 JPMorgan Chase &amp; Co.
+			</p>
+		</div>
+		
+		<div id="reserve-modal" class="modal" tabindex="-1">
+			<div class="modal-dialog modal-lg">
+				<div class="modal-content">
+					
+				</div>
+			</div>
+		</div>
+
+		<div id="close-sidebar-background-mask"></div>
+
+		
+		
+			<style id="antiClickjack">body{display:none !important;}</style>
+			<script type="text/javascript">
+				if (self === top) {
+					var antiClickjack = document.getElementById("antiClickjack");
+					antiClickjack.parentNode.removeChild(antiClickjack);
+				} else {
+					top.location = self.location;
+				}
+			</script>
+		
+		
+		
+		<script src="/includes/js/reservations.js?v=2.13"></script>
+	</body>
+</html>

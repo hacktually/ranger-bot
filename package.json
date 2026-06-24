@@ -1,0 +1,14 @@
+{
+  "name": "chase-lounge-watcher",
+  "version": "1.0.0",
+  "description": "Monitors Chase Lounge MSG reservations and sends email alerts",
+  "main": "check_reservations.js",
+  "scripts": {
+    "check": "node check_reservations.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.13",
+    "playwright": "^1.61.1"
+  }
+}

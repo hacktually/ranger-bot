@@ -1,0 +1,30 @@
+# Chase Lounge Watcher — crontab entry
+#
+# Runs check_reservations.js every 30 minutes, sourcing credentials from
+# environment.sh first. Logs output to /var/log/chase-watcher.log.
+#
+# HOW TO INSTALL:
+#   1. Open your crontab for editing:
+#        crontab -e
+#
+#   2. Paste the line below (update the paths to match where you placed the files):
+#
+# ┌──────────── minute (0,30 = top and half of every hour)
+# │  ┌─────────── hour (every hour)
+# │  │  ┌──────── day of month
+# │  │  │  ┌───── month
+# │  │  │  │  ┌── day of week
+# │  │  │  │  │
+# ─── ─ ─ ─ ─
+*/30 * * * * . /path/to/environment.sh && /usr/bin/node /path/to/check_reservations.js >> /var/log/chase-watcher.log 2>&1
+#
+# EXAMPLE (if files are in /home/youruser/chase-watcher/):
+#
+# */30 * * * * . /home/youruser/chase-watcher/environment.sh && /usr/bin/node /home/youruser/chase-watcher/check_reservations.js >> /var/log/chase-watcher.log 2>&1
+#
+# NOTES:
+#   - The leading `. ` (dot space) sources environment.sh into the cron shell
+#     so all exported variables are available to the Node process.
+#   - Find your node path with: which node
+#   - Make environment.sh non-world-readable: chmod 600 environment.sh
+#   - Tail the log live with: tail -f /var/log/chase-watcher.log
